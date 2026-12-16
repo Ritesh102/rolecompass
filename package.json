@@ -1,0 +1,14 @@
+{
+  "name": "rolecompass",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RoleCompass — AI career assistant with RAG job recommendations",
+  "scripts": {
+    "dev:api": "npm --prefix api run dev",
+    "dev:web": "npm --prefix web run dev",
+    "test": "npm --prefix api test",
+    "ingest": "npm --prefix api run ingest",
+    "embed": "npm --prefix api run embed",
+    "eval": "npm --prefix api run eval"
+  }
+}
