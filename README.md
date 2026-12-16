@@ -204,7 +204,9 @@ Summary:
 4. Deploy **`web/`** on [Vercel](https://vercel.com/).
 5. Set Render `CORS_ORIGIN` to the Vercel URL, set Vercel `NEXT_PUBLIC_API_URL` to the Render URL, and add the Vercel URL to Supabase Auth redirect / Site URL.
 
-Free-tier notes: Render services sleep after idle (first request ~30–60s), Supabase free projects can pause, and OpenAI needs a credit balance.
+Free-tier notes: Vercel is fine for this MVP; Supabase free projects can pause; OpenAI needs a credit balance for chat, embeddings, and explanations. Production currently uses a Neon Postgres claim for job data (expires unless you run `npx neonctl claim accept morning-leaf-34533351` and sign in). Auth still uses Supabase.
+
+**After first deploy, in Supabase → Authentication → URL configuration**, set Site URL to `https://rolecompass-web.vercel.app` and add `https://rolecompass-web.vercel.app/**` to Redirect URLs (keep `http://localhost:3000/**` for local).
 
 ## Job data attribution
 
