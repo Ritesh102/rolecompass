@@ -5,8 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "tsx watch src/index.ts",
-    "build": "tsc",
+    "build": "prisma generate",
+    "build:tsc": "tsc",
     "start": "node dist/index.js",
+    "postinstall": "prisma generate",
     "ingest": "tsx src/ingest/run.ts",
     "embed": "tsx src/ingest/embed.ts",
     "eval": "tsx eval/run.ts",

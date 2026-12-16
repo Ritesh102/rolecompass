@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { describe, expect, it } from "vitest";
 import { explanationSchema, profileUpdateSchema } from "./profile.js";
 

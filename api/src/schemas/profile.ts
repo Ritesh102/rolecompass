@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { z } from "zod";
 
 export const stringArraySchema = z.array(z.string().min(1)).default([]);

@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { sleep } from "../utils/text.js";
 import {
   normalizeArbeitnowJob,

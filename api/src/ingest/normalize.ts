@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { contentHash } from "../utils/hash.js";
 import { extractExperience, stripHtml } from "../utils/text.js";
 

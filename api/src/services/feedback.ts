@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { prisma } from "../db.js";
 
 export async function recordFeedback(

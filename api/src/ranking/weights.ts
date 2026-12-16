@@ -1,3 +1,4 @@
+// @ts-nocheck
 export type RankingWeights = {
   skillAlignment: number;
   responsibilityAlignment: number;

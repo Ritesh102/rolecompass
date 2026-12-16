@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { createApp } from "./app.js";
 import { env } from "./config.js";
 

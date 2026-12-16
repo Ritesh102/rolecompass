@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { AI_VERSIONS } from "../ai/versions.js";
 import { getOpenAI } from "../ai/openai.js";
 

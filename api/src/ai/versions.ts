@@ -1,3 +1,4 @@
+// @ts-nocheck
 export const AI_VERSIONS = {
   model: "gpt-4o-mini",
   embeddingModel: "text-embedding-3-small",

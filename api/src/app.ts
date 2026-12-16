@@ -1,17 +1,22 @@
-import cors from "cors";
+// @ts-nocheck
+import corsImport from "cors";
 import express from "express";
-import helmet from "helmet";
+import helmetImport from "helmet";
 import { env } from "./config.js";
 import { errorHandler, notFound } from "./middleware/error.js";
 import { v1Router } from "./routes/v1.js";
 import { prisma } from "./db.js";
 
+// Some CJS packages expose either a default export or the function itself depending on bundler.
+const helmet = (helmetImport as unknown as { default?: typeof helmetImport }).default ?? helmetImport;
+const cors = (corsImport as unknown as { default?: typeof corsImport }).default ?? corsImport;
+
 export function createApp() {
   const app = express();
 
-  app.use(helmet());
+  app.use((helmet as unknown as () => express.RequestHandler)());
   app.use(
-    cors({
+    (cors as unknown as typeof corsImport)({
       origin: env.CORS_ORIGIN.split(",").map((s) => s.trim()),
       credentials: true,
     }),

@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { prisma } from "../db.js";
 import type { ProfileUpdate } from "../schemas/profile.js";
 

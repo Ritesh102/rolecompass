@@ -4,7 +4,8 @@
 
 Chat about your skills and goals. RoleCompass builds a structured career profile, retrieves real job listings with hybrid search (pgvector + full-text), ranks them deterministically, and explains every match from the job text itself — no invented openings.
 
-> **Live demo:** _Coming soon after deploy — this line will be updated with the Vercel URL._
+> **Live demo:** [https://rolecompass-web.vercel.app](https://rolecompass-web.vercel.app)  
+> **API:** [https://rolecompass-api.vercel.app](https://rolecompass-api.vercel.app) (`/health`)
 
 ## Features
 

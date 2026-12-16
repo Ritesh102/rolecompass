@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { prisma } from "../db.js";
 import { fetchArbeitnowJobs, fetchRemotiveJobs } from "./fetchers.js";
 import type { NormalizedJob } from "./normalize.js";

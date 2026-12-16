@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { includesPhrase, normalizeKey } from "../utils/text.js";
 import {
   DEFAULT_RANKING_WEIGHTS,

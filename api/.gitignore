@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+
+.vercel
+.env.production
+.env.neon
+.env.localdocker.bak
+jobs*.sql
+scripts/check-db-url.mjs
+scripts/copy-jobs-to-neon.mjs
+.vercel
+.env*

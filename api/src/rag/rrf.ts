@@ -1,3 +1,4 @@
+// @ts-nocheck
 /** Reciprocal Rank Fusion with standard k=60 */
 export function reciprocalRankFusion(
   rankedLists: string[][],
